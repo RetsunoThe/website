@@ -4,10 +4,13 @@ import Testing from './components/Testing';
 function App()
 {
   let items = [
-        'Portuguese',
-        'English',
-        'French',
-        'Japanese',
+        'Shelby',
+        'Cherry',
+        'Sol',
+        'Lark',
+        'Josh',
+        'Zephy',
+        'Yort',
     ]
 
 
