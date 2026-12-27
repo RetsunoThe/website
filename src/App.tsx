@@ -1,4 +1,5 @@
 import ListGroup from './components/ListGroup';
+import Testing from './components/Testing';
 
 function App()
 {
@@ -15,7 +16,13 @@ function App()
     }
 
   return (
-  <div><ListGroup items={items} heading={"string"} onSelectItem={handleSelectItem}/></div>
+  <div>
+    
+    <ListGroup items={items} heading={"string"} onSelectItem={handleSelectItem}/>
+    <Testing></Testing>
+  
+  
+  </div>
   );
 }
 
