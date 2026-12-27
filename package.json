@@ -1,6 +1,6 @@
 {
-  "name": "Website",
-  "homepage": "http://retsunothe.github.io/Website/",
+  "name": "website",
+  "homepage": "http://retsunothe.github.io/website/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
