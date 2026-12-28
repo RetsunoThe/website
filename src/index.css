@@ -1,11 +1,73 @@
 body 
 {
-    background-color:rgb(255, 247, 238);
+    background-color:rgb(27, 53, 74);
+
+    margin: 10px;
+    text-align: center;
 }
 
 
 
-#p1
+
+
+
+
+
+#header
 {
-    color: rgb(78, 255, 98);
+    font-family: "Press Start 2P";
+    color:rgb(255, 237, 237);
+}
+
+.headerButton
+{
+    padding: 10px;
+    margin: 1%;
+    border: 1px;
+    border-color: rgb(255, 237, 237);
+    border-radius: 40px;
+
+    color: rgb(27, 53, 74);
+    background-color: rgb(255, 237, 237);
+
+    font-family: "Press Start 2P";
+
+    font-size: 20px;
+
+}
+
+#icon
+{
+    margin-top: 100px;
+    margin-bottom: 20px;
+    border-radius: 100%;
+}
+
+.headerBox
+{
+    border:5px;
+
+    padding:5px;
+    border:0%;
+    margin:5px;
+
+}
+
+.headerContainer
+{
+    position: sticky;
+    top: 0;
+}
+
+
+.warning
+{
+    background-color: rgb(154, 71, 23);
+}
+
+
+.textDefault
+{
+    color:white;
+    font-size: 20px;
 }

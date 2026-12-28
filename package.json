@@ -9,11 +9,11 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@fontsource/press-start-2p": "^6.0.0",
     "bootstrap": "^5.3.9",
     "gh-pages": "^6.3.0",
     "react": "^19.3.1",

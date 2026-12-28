@@ -1,8 +1,13 @@
 // import ListGroup from './components/ListGroup';
-import Testing from './components/Testing';
+import Header from './components/header';
+import Bio from './components/bio';
 
 function App()
 {
+
+  const page = 0;
+
+
   // let items = [
   //       'Shelby',
   //       'Cherry',
@@ -22,7 +27,11 @@ function App()
   <div>
     
     {/* <ListGroup items={items} heading={"string"} onSelectItem={handleSelectItem}/> */}
-    <Testing></Testing>
+    
+    
+    <Header></Header>
+
+    {page === 0 && <Bio></Bio>}
   
   
   </div>
