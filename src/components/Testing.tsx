@@ -7,24 +7,16 @@ function Testing()
 {
 
 
-    const number = 1;
-
-    const list = [
-        "Canada",
-        "Tokyo",
-        "Sweden",
-        "France",
-        "Buthan"
-    ]
-
     return <>
     
 
 
 
-        <p>fodase {number}</p>
-
-        <p>{list.map((item) => <p>{item}</p>) } </p>
+        <h1>Retsuno</h1>
+        <p id="p1">writing a bunch of stuff to test out stuff and css and stuff blehhh</p>
+        <p>writing a bunch of stuff to test out stuff and css and stuff blehhh</p>
+        <p>writing a bunch of stuff to test out stuff and css and stuff blehhh</p>
+        <p>writing a bunch of stuff to test out stuff and css and stuff blehhh</p>
     
     </>
 }

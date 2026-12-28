@@ -21,7 +21,7 @@ function ListGroup({items, heading, onSelectItem}: Props)
     }
 
     return <>
-        <h1>{heading}</h1>
+        <h1 className="test">{heading}</h1>
         <h1>{getMessage()}</h1>
         
         <ul className="list-group">
