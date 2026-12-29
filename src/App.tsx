@@ -1,27 +1,23 @@
 // import ListGroup from './components/ListGroup';
 import Header from './components/header';
-import Bio from './components/bio';
+import Page1 from './components/page1';
+import Page2 from './components/page2';
+import Page3 from './components/page3';
+import Page4 from './components/page4';
+
+import React, { useState } from 'react';
 
 function App()
 {
 
-  const page = 0;
+  
 
 
-  // let items = [
-  //       'Shelby',
-  //       'Cherry',
-  //       'Sol',
-  //       'Lark',
-  //       'Josh',
-  //       'Lark',
-  //       'Lark',
-  //   ]
+  const [page, setPage] = useState(0);
 
-
-  //   const handleSelectItem = (item: string) => {
-  //     console.log(item);
-  //   }
+  const handleSendData = (data: number) => {
+    setPage(data);
+  }
 
   return (
   <div>
@@ -29,9 +25,12 @@ function App()
     {/* <ListGroup items={items} heading={"string"} onSelectItem={handleSelectItem}/> */}
     
     
-    <Header></Header>
+    <Header onSendData={handleSendData}></Header>
 
-    {page === 0 && <Bio></Bio>}
+    {page === 0 && <Page1></Page1>}
+    {page === 1 && <Page2></Page2>}
+    {page === 2 && <Page3></Page3>}
+    {page === 3 && <Page4></Page4>}
   
   
   </div>

@@ -2,9 +2,13 @@
 import icon from "../assets/icon.jpg";
 
 
-function Header()
-{
+interface props {
+    onSendData: (data: number) => void;
+}
 
+function Header({onSendData}: props)
+{
+    
 
     return <>
     
@@ -19,11 +23,13 @@ function Header()
 
         <div className="headerContainer container">
             <div className="headerBox row">
-                <div className="headerButton col">bio</div>
+                <div className="headerButton col" onClick={() => onSendData(0)}>bio</div>
 
-                <div className="headerButton col">comission</div>
+                <div className="headerButton col" onClick={() => onSendData(1)}>comission</div>
 
-                <div className="headerButton col">projects</div>
+                <div className="headerButton col" onClick={() => onSendData(2)}>projects</div>
+
+                <div className="headerButton col" onClick={() => onSendData(3)}>language</div>
             </div>
 
         
