@@ -5,7 +5,7 @@ import Page2 from './components/page2';
 import Page3 from './components/page3';
 import Page4 from './components/page4';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 function App()
 {
